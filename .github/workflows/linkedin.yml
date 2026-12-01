@@ -1,0 +1,31 @@
+name: LinkedIn
+on:
+  schedule:
+    - cron: "15 7 * * 2,3,4"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "1 = test sans publier, 0 = publier vraiment"
+        default: "1"
+      post_date:
+        description: "Date AAAA-MM-JJ du post a traiter (vide = aujourd'hui)"
+        default: ""
+permissions:
+  contents: write
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publier le post du jour
+        run: python linkedin_publish.py
+        env:
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
+          POST_DATE: ${{ github.event.inputs.post_date || '' }}
+      - name: Sauvegarder l'etat
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add linkedin_state.json
+          git diff --cached --quiet || (git commit -m "linkedin state" && git push)
