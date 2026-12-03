@@ -67,7 +67,7 @@ if DRY:
 # 4) créer le conteneur Reel, attendre le traitement, publier
 r = requests.post(f"{API}/me/media", data={
     "media_type": "REELS", "video_url": video_url,
-    "caption": item["caption"], "share_to_feed": "true",
+    "caption": item["caption"], "share_to_feed": "true", "trial_params": json.dumps({"graduation_strategy": "SS_PERFORMANCE"}),
     "access_token": TOKEN}, timeout=120)
 print(r.status_code, r.text)
 r.raise_for_status()
