@@ -2,6 +2,8 @@ name: LinkedIn
 on:
   schedule:
     - cron: "15 7 * * 1-5"
+    - cron: "45 7 * * 1-5"
+    - cron: "15 8 * * 1-5"
   workflow_dispatch:
     inputs:
       dry_run:
