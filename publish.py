@@ -1,5 +1,5 @@
 """Publie le prochain Reel de queue.json sur Instagram (API Instagram Login)."""
-import json, os, sys, time, subprocess, zipfile, shutil, datetime
+import json, os, sys, time, subprocess, zipfile, shutil, datetime, re
 import requests
 
 DRY = os.environ.get("DRY_RUN", "false").lower() == "true"
@@ -44,6 +44,20 @@ with zipfile.ZipFile(zpath) as z:
         shutil.copyfileobj(src, dst)
 os.remove(zpath)
 print("vidéo extraite :", os.path.getsize(out), "octets")
+# 2bis) couper les dernières secondes pour que la durée diffère de l'original
+TRIM = float(os.environ.get("TRIM_END", "3"))
+if TRIM > 0:
+    subprocess.run([sys.executable, "-m", "pip", "install", "-q", "imageio-ffmpeg"], check=True)
+    ff = subprocess.check_output([sys.executable, "-c", "import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())"]).decode().strip()
+    info = subprocess.run([ff, "-i", out], capture_output=True, text=True).stderr
+    m = re.search(r"Duration: (\d+):(\d+):([\d.]+)", info)
+    dur = int(m.group(1)) * 3600 + int(m.group(2)) * 60 + float(m.group(3)) if m else 0
+    if dur > TRIM + 5:
+        subprocess.run([ff, "-y", "-i", out, "-t", f"{dur - TRIM:.2f}", "-c:v", "libx264", "-crf", "23", "-preset", "fast", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", out + ".t.mp4"], check=True)
+        os.replace(out + ".t.mp4", out)
+        print(f"fin coupee : {dur:.1f}s -> {dur - TRIM:.1f}s")
+    else:
+        print("video trop courte, pas de coupe :", dur)
 if os.path.getsize(out) > 90_000_000: subprocess.run([sys.executable, "-m", "pip", "install", "-q", "imageio-ffmpeg"], check=True); ff = subprocess.check_output([sys.executable, "-c", "import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())"]).decode().strip(); subprocess.run([ff, "-y", "-i", out, "-c:v", "libx264", "-crf", "26", "-preset", "fast", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", out + ".s.mp4"], check=True); os.replace(out + ".s.mp4", out); print("video compressee :", os.path.getsize(out))
 
 # 3) héberger temporairement la vidéo sur la branche orpheline "media"
