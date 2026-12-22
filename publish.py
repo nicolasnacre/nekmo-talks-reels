@@ -93,12 +93,21 @@ if DRY:
     print("DRY_RUN : arrêt avant l'appel Instagram.")
     sys.exit(0)
 
-# 4) créer le conteneur Reel (Reel classique, pas d'essai), attendre le traitement, publier
-r = requests.post(f"{API}/me/media", data={
-    "media_type": "REELS", "video_url": video_url,
-    "caption": item["caption"], "share_to_feed": "true",
-    "access_token": TOKEN}, timeout=120)
-print(r.status_code, r.text)
+# 4) créer le conteneur Reel (classique, ou d'essai si "trial": true dans queue.json),
+#    attendre le traitement, publier
+trial = bool(item.get("trial"))
+params = {"media_type": "REELS", "video_url": video_url,
+          "caption": item["caption"], "access_token": TOKEN}
+if trial:
+    # essai : montré aux non-abonnés, partagé à tous par Instagram s'il marche bien
+    r = requests.post(f"{API}/me/media", data={
+        **params, "trial_params": json.dumps({"graduation_strategy": "SS_PERFORMANCE"})}, timeout=120)
+    if r.status_code == 400:
+        print("Essai refusé par Instagram, publication en Reel classique :", r.text)
+        trial = False
+if not trial:
+    r = requests.post(f"{API}/me/media", data={**params, "share_to_feed": "true"}, timeout=120)
+print("mode :", "essai" if trial else "classique", r.status_code, r.text)
 r.raise_for_status()
 cid = r.json()["id"]
 for _ in range(60):
@@ -116,7 +125,7 @@ print(r.status_code, r.text)
 r.raise_for_status()
 
 state["next"] = i + 1
-state["published"].append({"n": item["n"], "id": r.json().get("id"),
+state["published"].append({"n": item["n"], "id": r.json().get("id"), "trial": trial,
                            "at": datetime.datetime.utcnow().isoformat() + "Z"})
 json.dump(state, open("state.json", "w"), indent=1)
 print("Publié.")
