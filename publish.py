@@ -11,6 +11,14 @@ API = "https://graph.instagram.com/v23.0"
 queue = json.load(open("queue.json", encoding="utf-8"))
 state = json.load(open("state.json"))
 
+# un seul Reel par jour : Google lance vers 18h, le planning GitHub sert de secours
+if state["published"] and not DRY:
+    last = datetime.datetime.fromisoformat(state["published"][-1]["at"].rstrip("Z"))
+    hours = (datetime.datetime.utcnow() - last).total_seconds() / 3600
+    if hours < 12:
+        print(f"Déjà un Reel publié il y a {hours:.1f} h, rien à faire.")
+        sys.exit(0)
+
 # prochain élément non ignoré
 i = state["next"]
 while i < len(queue) and queue[i]["skip"]:
