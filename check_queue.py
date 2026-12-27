@@ -40,7 +40,8 @@ def main():
     nxt = json.loads(git("show", "origin/main:state.json"))["next"]
 
     # 1. seul queue.json change
-    autres = {l[3:].strip() for l in git("status", "--porcelain").splitlines()}
+    # (les fichiers non suivis, comme un script de travail, ne partent pas avec le commit : ils sont ignorés)
+    autres = {l[3:].strip() for l in git("status", "--porcelain").splitlines() if not l.startswith("??")}
     autres |= set(git("diff", "--name-only", "origin/main", "HEAD").split())
     autres.discard("queue.json")
     if autres:
