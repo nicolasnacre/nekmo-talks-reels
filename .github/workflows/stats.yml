@@ -1,7 +1,10 @@
 name: Statistiques Instagram
 on:
-  schedule:
-    - cron: "10 0 * * *"
+  # Part juste apres chaque execution de "Publier un Reel" (publication du soir, puis passage de secours),
+  # donc jamais pendant qu'une publication enregistre son etat dans le depot.
+  workflow_run:
+    workflows: ["Publier un Reel"]
+    types: [completed]
   workflow_dispatch:
 permissions:
   contents: write
@@ -18,8 +21,9 @@ jobs:
       - name: Collecter
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
-          # "0" : seulement ce qui est deja visible sur le profil. "1" : ajoute les chiffres prives.
-          STATS_COMPLETES: "0"
+          # "1" : chiffres complets, y compris les chiffres prives (accord de Nicolas du 28/12/2026).
+          # "0" : seulement ce qui est deja visible sur le profil.
+          STATS_COMPLETES: "1"
         run: python stats.py
       - name: Enregistrer
         run: |
