@@ -1,9 +1,9 @@
 {
- "collecte_le": "2026-12-29T01:13:27Z",
+ "collecte_le": "2026-12-29T17:38:49Z",
  "mode": "complet",
  "compte": {
   "nom": "nekmo_talks",
-  "abonnes": 3552,
+  "abonnes": 3572,
   "abonnements": 2,
   "publications": 81
  },
@@ -18,7 +18,7 @@
   },
   {
    "date": "2026-12-29",
-   "abonnes": 3552
+   "abonnes": 3572
   }
  ],
  "reels": [
@@ -30,16 +30,16 @@
    "fichier": "ssstik.io_1791291095347.mp4",
    "accroche": "Les avances : le plus grand piège de l'industrie musicale ? Ça dépend de ce que dit ton contrat.",
    "lien": "https://www.instagram.com/reel/DgrScuozMgU/",
-   "jaime": 115,
+   "jaime": 116,
    "commentaires": 3,
    "dans_le_fil": true,
-   "views": 3268,
-   "reach": 2101,
-   "saved": 55,
+   "views": 3270,
+   "reach": 2104,
+   "saved": 56,
    "shares": 107,
-   "total_interactions": 288,
-   "ig_reels_avg_watch_time": 56345,
-   "ig_reels_video_view_total_time": 126608140
+   "total_interactions": 290,
+   "ig_reels_avg_watch_time": 56375,
+   "ig_reels_video_view_total_time": 126789611
   },
   {
    "n": 2,
@@ -71,13 +71,13 @@
    "jaime": 31,
    "commentaires": 0,
    "dans_le_fil": true,
-   "views": 1628,
-   "reach": 1122,
+   "views": 1631,
+   "reach": 1124,
    "saved": 4,
    "shares": 4,
    "total_interactions": 40,
-   "ig_reels_avg_watch_time": 13974,
-   "ig_reels_video_view_total_time": 16545910
+   "ig_reels_avg_watch_time": 14001,
+   "ig_reels_video_view_total_time": 16606166
   },
   {
    "n": 4,
@@ -87,16 +87,16 @@
    "fichier": "8c0f9e9b-4ce6-450b-a7e5-6090f7c00891.MP4",
    "accroche": "Label, distribution, publishing : tu confonds encore ?",
    "lien": "https://www.instagram.com/reel/DgzUeLzMT-L/",
-   "jaime": 129,
+   "jaime": 130,
    "commentaires": 0,
    "dans_le_fil": true,
-   "views": 5582,
-   "reach": 4019,
-   "saved": 75,
-   "shares": 31,
-   "total_interactions": 241,
-   "ig_reels_avg_watch_time": 23342,
-   "ig_reels_video_view_total_time": 93369400
+   "views": 5613,
+   "reach": 4042,
+   "saved": 76,
+   "shares": 32,
+   "total_interactions": 244,
+   "ig_reels_avg_watch_time": 23346,
+   "ig_reels_video_view_total_time": 93853991
   },
   {
    "n": 5,
@@ -109,13 +109,13 @@
    "jaime": 29,
    "commentaires": 1,
    "dans_le_fil": true,
-   "views": 2148,
-   "reach": 1565,
+   "views": 2151,
+   "reach": 1569,
    "saved": 13,
    "shares": 12,
    "total_interactions": 55,
-   "ig_reels_avg_watch_time": 23470,
-   "ig_reels_video_view_total_time": 38819866
+   "ig_reels_avg_watch_time": 23526,
+   "ig_reels_video_view_total_time": 38959759
   },
   {
    "n": 6,
@@ -128,13 +128,13 @@
    "jaime": 30,
    "commentaires": 1,
    "dans_le_fil": true,
-   "views": 1859,
-   "reach": 1446,
+   "views": 1863,
+   "reach": 1448,
    "saved": 9,
    "shares": 6,
    "total_interactions": 47,
-   "ig_reels_avg_watch_time": 19530,
-   "ig_reels_video_view_total_time": 28513998
+   "ig_reels_avg_watch_time": 19598,
+   "ig_reels_video_view_total_time": 28672658
   },
   {
    "n": 7,
@@ -147,13 +147,13 @@
    "jaime": 20,
    "commentaires": 1,
    "dans_le_fil": true,
-   "views": 1072,
-   "reach": 699,
+   "views": 1076,
+   "reach": 700,
    "saved": 3,
    "shares": 6,
    "total_interactions": 32,
-   "ig_reels_avg_watch_time": 40025,
-   "ig_reels_video_view_total_time": 29778962
+   "ig_reels_avg_watch_time": 40063,
+   "ig_reels_video_view_total_time": 29967516
   },
   {
    "n": 8,
@@ -166,13 +166,13 @@
    "jaime": 35,
    "commentaires": 4,
    "dans_le_fil": true,
-   "views": 1837,
-   "reach": 1331,
+   "views": 1848,
+   "reach": 1343,
    "saved": 10,
    "shares": 4,
    "total_interactions": 54,
-   "ig_reels_avg_watch_time": 29787,
-   "ig_reels_video_view_total_time": 40689854
+   "ig_reels_avg_watch_time": 29695,
+   "ig_reels_video_view_total_time": 40801846
   },
   {
    "n": 9,
@@ -182,16 +182,16 @@
    "fichier": "9b850bcc-a9a3-4435-ab2d-c677b6a680dc.MP4",
    "accroche": "Aujourd'hui, les maisons de disques signent des audiences, pas seulement des artistes.",
    "lien": "https://www.instagram.com/reel/DhAI8iOBLHz/",
-   "jaime": 23,
+   "jaime": 24,
    "commentaires": 0,
    "dans_le_fil": true,
-   "views": 1608,
-   "reach": 1081,
-   "saved": 12,
+   "views": 1639,
+   "reach": 1110,
+   "saved": 13,
    "shares": 12,
-   "total_interactions": 48,
-   "ig_reels_avg_watch_time": 24509,
-   "ig_reels_video_view_total_time": 27867063
+   "total_interactions": 50,
+   "ig_reels_avg_watch_time": 24322,
+   "ig_reels_video_view_total_time": 28360066
   },
   {
    "n": 10,
@@ -204,13 +204,13 @@
    "jaime": 66,
    "commentaires": 3,
    "dans_le_fil": true,
-   "views": 2455,
-   "reach": 1862,
+   "views": 2471,
+   "reach": 1872,
    "saved": 32,
    "shares": 25,
    "total_interactions": 129,
-   "ig_reels_avg_watch_time": 27503,
-   "ig_reels_video_view_total_time": 52834632
+   "ig_reels_avg_watch_time": 27521,
+   "ig_reels_video_view_total_time": 53199067
   },
   {
    "n": 11,
@@ -223,13 +223,13 @@
    "jaime": 30,
    "commentaires": 1,
    "dans_le_fil": true,
-   "views": 2385,
-   "reach": 1808,
+   "views": 2400,
+   "reach": 1815,
    "saved": 8,
    "shares": 8,
    "total_interactions": 48,
-   "ig_reels_avg_watch_time": 30959,
-   "ig_reels_video_view_total_time": 54736414
+   "ig_reels_avg_watch_time": 31026,
+   "ig_reels_video_view_total_time": 55196565
   },
   {
    "n": 12,
@@ -242,13 +242,13 @@
    "jaime": 23,
    "commentaires": 0,
    "dans_le_fil": true,
-   "views": 2178,
-   "reach": 1601,
+   "views": 2202,
+   "reach": 1626,
    "saved": 7,
    "shares": 1,
    "total_interactions": 31,
-   "ig_reels_avg_watch_time": 19785,
-   "ig_reels_video_view_total_time": 33576259
+   "ig_reels_avg_watch_time": 19747,
+   "ig_reels_video_view_total_time": 33866166
   },
   {
    "n": 13,
@@ -261,13 +261,13 @@
    "jaime": 7,
    "commentaires": 0,
    "dans_le_fil": true,
-   "views": 680,
-   "reach": 418,
-   "saved": 1,
+   "views": 712,
+   "reach": 435,
+   "saved": 2,
    "shares": 1,
-   "total_interactions": 10,
-   "ig_reels_avg_watch_time": 31073,
-   "ig_reels_video_view_total_time": 13921027
+   "total_interactions": 11,
+   "ig_reels_avg_watch_time": 31238,
+   "ig_reels_video_view_total_time": 14557017
   },
   {
    "n": 14,
@@ -280,13 +280,13 @@
    "jaime": 11,
    "commentaires": 1,
    "dans_le_fil": true,
-   "views": 722,
-   "reach": 453,
+   "views": 734,
+   "reach": 459,
    "saved": 2,
    "shares": 2,
    "total_interactions": 17,
-   "ig_reels_avg_watch_time": 31606,
-   "ig_reels_video_view_total_time": 15234369
+   "ig_reels_avg_watch_time": 31813,
+   "ig_reels_video_view_total_time": 15620418
   },
   {
    "n": 15,
@@ -296,16 +296,16 @@
    "fichier": "tiktok_2026-12-06_7716137615761624359.mp4",
    "accroche": "L'industrie de la musique est sous perfusion de subventions publiques.",
    "lien": "https://www.instagram.com/reel/DhOsXbIxZ3j/",
-   "jaime": 65,
+   "jaime": 68,
    "commentaires": 9,
    "dans_le_fil": true,
-   "views": 2352,
-   "reach": 1503,
-   "saved": 24,
+   "views": 2391,
+   "reach": 1531,
+   "saved": 25,
    "shares": 31,
-   "total_interactions": 132,
-   "ig_reels_avg_watch_time": 38274,
-   "ig_reels_video_view_total_time": 59708730
+   "total_interactions": 136,
+   "ig_reels_avg_watch_time": 37994,
+   "ig_reels_video_view_total_time": 60373603
   },
   {
    "n": 16,
@@ -315,16 +315,16 @@
    "fichier": "ssstik.io_@nicolas_nekmo_1791291663029.mp4",
    "accroche": "Oublie le marketing digital classique et le marketing d'influence : le nouveau terrain, c'est le travail sur les fanbases.",
    "lien": "https://www.instagram.com/reel/DhRHOaFBpZP/",
-   "jaime": 124,
+   "jaime": 127,
    "commentaires": 7,
    "dans_le_fil": true,
-   "views": 4224,
-   "reach": 2831,
+   "views": 4356,
+   "reach": 2908,
    "saved": 109,
    "shares": 84,
-   "total_interactions": 333,
-   "ig_reels_avg_watch_time": 43952,
-   "ig_reels_video_view_total_time": 126496071
+   "total_interactions": 336,
+   "ig_reels_avg_watch_time": 44289,
+   "ig_reels_video_view_total_time": 131673598
   },
   {
    "n": 17,
@@ -353,16 +353,16 @@
    "fichier": "ssstik.io_@nicolas_nekmo_1791291684104.mp4",
    "accroche": "Pas besoin de faire des millions de streams pour toucher de l'argent quand on est artiste indépendant.",
    "lien": "https://www.instagram.com/reel/DhVwQZ8p8sM/",
-   "jaime": 155,
+   "jaime": 165,
    "commentaires": 5,
    "dans_le_fil": true,
-   "views": 7061,
-   "reach": 5736,
-   "saved": 270,
-   "shares": 166,
-   "total_interactions": 607,
-   "ig_reels_avg_watch_time": 18054,
-   "ig_reels_video_view_total_time": 104334815
+   "views": 7235,
+   "reach": 5838,
+   "saved": 277,
+   "shares": 168,
+   "total_interactions": 627,
+   "ig_reels_avg_watch_time": 18390,
+   "ig_reels_video_view_total_time": 108799373
   },
   {
    "n": 19,
@@ -372,16 +372,16 @@
    "fichier": "tiktok_2026-11-10_7706586781856107809.mp4",
    "accroche": "3 raisons pour lesquelles manager est le pire métier de l'industrie.",
    "lien": "https://www.instagram.com/reel/DhYU_8pMs-E/",
-   "jaime": 28,
+   "jaime": 29,
    "commentaires": 0,
    "dans_le_fil": true,
-   "views": 2674,
-   "reach": 2009,
-   "saved": 10,
+   "views": 2722,
+   "reach": 2046,
+   "saved": 11,
    "shares": 14,
-   "total_interactions": 56,
-   "ig_reels_avg_watch_time": 14826,
-   "ig_reels_video_view_total_time": 29904783
+   "total_interactions": 58,
+   "ig_reels_avg_watch_time": 14787,
+   "ig_reels_video_view_total_time": 30431859
   },
   {
    "n": 20,
@@ -391,16 +391,16 @@
    "fichier": "ssstik.io_@nicolas_nekmo_1791289683112.mp4",
    "accroche": "La recette du succès d'un artiste tient en 4 mots : authentique, sincère, singulier, exigeant.",
    "lien": "https://www.instagram.com/reel/Dha560RRkM2/",
-   "jaime": 123,
+   "jaime": 126,
    "commentaires": 4,
    "dans_le_fil": true,
-   "views": 3741,
-   "reach": 2467,
-   "saved": 93,
+   "views": 3858,
+   "reach": 2566,
+   "saved": 98,
    "shares": 59,
-   "total_interactions": 285,
-   "ig_reels_avg_watch_time": 33961,
-   "ig_reels_video_view_total_time": 87688573
+   "total_interactions": 293,
+   "ig_reels_avg_watch_time": 33707,
+   "ig_reels_video_view_total_time": 90166517
   },
   {
    "n": 21,
@@ -413,13 +413,13 @@
    "jaime": 39,
    "commentaires": 1,
    "dans_le_fil": false,
-   "views": 2912,
-   "reach": 2382,
-   "saved": 57,
-   "shares": 15,
+   "views": 2977,
+   "reach": 2431,
+   "saved": 56,
+   "shares": 16,
    "total_interactions": 112,
-   "ig_reels_avg_watch_time": 35888,
-   "ig_reels_video_view_total_time": 87782953
+   "ig_reels_avg_watch_time": 36008,
+   "ig_reels_video_view_total_time": 90021203
   },
   {
    "n": 22,
@@ -429,16 +429,35 @@
    "fichier": "ssstik.io_@nicolas_nekmo_1791291241190.mp4",
    "accroche": "Pas besoin de faire un hit pour vivre de ta musique quand tu es artiste indépendant.",
    "lien": "https://www.instagram.com/reel/DhgDWdLpaws/",
-   "jaime": 64,
-   "commentaires": 4,
+   "jaime": 88,
+   "commentaires": 7,
    "dans_le_fil": true,
-   "views": 2959,
-   "reach": 2141,
-   "saved": 50,
-   "shares": 15,
-   "total_interactions": 134,
-   "ig_reels_avg_watch_time": 29453,
-   "ig_reels_video_view_total_time": 64091148
+   "views": 4354,
+   "reach": 3164,
+   "saved": 73,
+   "shares": 27,
+   "total_interactions": 196,
+   "ig_reels_avg_watch_time": 33624,
+   "ig_reels_video_view_total_time": 108507095
+  },
+  {
+   "n": 23,
+   "id": "18076338212504945",
+   "essai": true,
+   "publie_le": "2026-12-29T17:38:32.188714Z",
+   "fichier": "tiktok_2026-11-12_7707192890212093217.mp4",
+   "accroche": "Disque d'or, de platine, de diamant : combien ça rapporte vraiment à l'artiste ?",
+   "lien": "https://www.instagram.com/reel/DhioUSazCqJ/",
+   "jaime": 0,
+   "commentaires": 0,
+   "dans_le_fil": false,
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0,
+   "ig_reels_video_view_total_time": 0
   }
  ],
  "erreurs": []
