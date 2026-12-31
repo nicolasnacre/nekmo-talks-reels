@@ -1,11 +1,11 @@
 {
- "collecte_le": "2026-12-31T17:45:14Z",
+ "collecte_le": "2026-12-31T22:47:23Z",
  "mode": "complet",
  "compte": {
   "nom": "nekmo_talks",
-  "abonnes": 3599,
+  "abonnes": 3607,
   "abonnements": 2,
-  "publications": 82
+  "publications": 84
  },
  "abonnes_par_jour": [
   {
@@ -26,7 +26,7 @@
   },
   {
    "date": "2026-12-31",
-   "abonnes": 3599
+   "abonnes": 3607
   }
  ],
  "reels": [
@@ -98,13 +98,13 @@
    "jaime": 131,
    "commentaires": 0,
    "dans_le_fil": true,
-   "views": 5670,
-   "reach": 4090,
+   "views": 5672,
+   "reach": 4091,
    "saved": 79,
    "shares": 32,
    "total_interactions": 248,
-   "ig_reels_avg_watch_time": 23235,
-   "ig_reels_video_view_total_time": 94589768
+   "ig_reels_avg_watch_time": 23229,
+   "ig_reels_video_view_total_time": 94591460
   },
   {
    "n": 5,
@@ -136,13 +136,13 @@
    "jaime": 30,
    "commentaires": 1,
    "dans_le_fil": true,
-   "views": 1868,
-   "reach": 1456,
+   "views": 1869,
+   "reach": 1458,
    "saved": 9,
    "shares": 6,
    "total_interactions": 47,
-   "ig_reels_avg_watch_time": 19596,
-   "ig_reels_video_view_total_time": 28767517
+   "ig_reels_avg_watch_time": 19583,
+   "ig_reels_video_view_total_time": 28768376
   },
   {
    "n": 7,
@@ -155,13 +155,13 @@
    "jaime": 20,
    "commentaires": 1,
    "dans_le_fil": true,
-   "views": 1081,
-   "reach": 706,
+   "views": 1082,
+   "reach": 707,
    "saved": 3,
    "shares": 6,
    "total_interactions": 32,
-   "ig_reels_avg_watch_time": 39871,
-   "ig_reels_video_view_total_time": 30023097
+   "ig_reels_avg_watch_time": 39819,
+   "ig_reels_video_view_total_time": 30023910
   },
   {
    "n": 8,
@@ -174,13 +174,13 @@
    "jaime": 35,
    "commentaires": 4,
    "dans_le_fil": true,
-   "views": 1854,
-   "reach": 1351,
+   "views": 1855,
+   "reach": 1353,
    "saved": 10,
    "shares": 4,
    "total_interactions": 54,
-   "ig_reels_avg_watch_time": 29593,
-   "ig_reels_video_view_total_time": 40838818
+   "ig_reels_avg_watch_time": 29576,
+   "ig_reels_video_view_total_time": 40845372
   },
   {
    "n": 9,
@@ -193,13 +193,13 @@
    "jaime": 25,
    "commentaires": 0,
    "dans_le_fil": true,
-   "views": 1668,
-   "reach": 1138,
+   "views": 1671,
+   "reach": 1141,
    "saved": 13,
    "shares": 12,
    "total_interactions": 51,
-   "ig_reels_avg_watch_time": 24439,
-   "ig_reels_video_view_total_time": 29131937
+   "ig_reels_avg_watch_time": 24387,
+   "ig_reels_video_view_total_time": 29143578
   },
   {
    "n": 10,
@@ -212,13 +212,13 @@
    "jaime": 67,
    "commentaires": 3,
    "dans_le_fil": true,
-   "views": 2489,
-   "reach": 1880,
+   "views": 2491,
+   "reach": 1882,
    "saved": 33,
    "shares": 25,
    "total_interactions": 131,
-   "ig_reels_avg_watch_time": 27566,
-   "ig_reels_video_view_total_time": 53727896
+   "ig_reels_avg_watch_time": 27539,
+   "ig_reels_video_view_total_time": 53730025
   },
   {
    "n": 11,
@@ -231,13 +231,13 @@
    "jaime": 30,
    "commentaires": 1,
    "dans_le_fil": true,
-   "views": 2433,
+   "views": 2438,
    "reach": 1825,
    "saved": 8,
    "shares": 8,
    "total_interactions": 48,
-   "ig_reels_avg_watch_time": 31036,
-   "ig_reels_video_view_total_time": 55866192
+   "ig_reels_avg_watch_time": 31012,
+   "ig_reels_video_view_total_time": 55915693
   },
   {
    "n": 12,
@@ -250,13 +250,13 @@
    "jaime": 23,
    "commentaires": 0,
    "dans_le_fil": true,
-   "views": 2230,
+   "views": 2234,
    "reach": 1646,
    "saved": 7,
    "shares": 1,
    "total_interactions": 31,
-   "ig_reels_avg_watch_time": 19701,
-   "ig_reels_video_view_total_time": 34221724
+   "ig_reels_avg_watch_time": 19711,
+   "ig_reels_video_view_total_time": 34298503
   },
   {
    "n": 13,
@@ -269,13 +269,13 @@
    "jaime": 7,
    "commentaires": 0,
    "dans_le_fil": true,
-   "views": 739,
-   "reach": 449,
+   "views": 740,
+   "reach": 450,
    "saved": 2,
    "shares": 1,
    "total_interactions": 11,
-   "ig_reels_avg_watch_time": 31244,
-   "ig_reels_video_view_total_time": 15184751
+   "ig_reels_avg_watch_time": 31182,
+   "ig_reels_video_view_total_time": 15185707
   },
   {
    "n": 14,
@@ -288,13 +288,13 @@
    "jaime": 11,
    "commentaires": 1,
    "dans_le_fil": true,
-   "views": 765,
-   "reach": 479,
+   "views": 767,
+   "reach": 480,
    "saved": 2,
    "shares": 2,
    "total_interactions": 17,
-   "ig_reels_avg_watch_time": 32344,
-   "ig_reels_video_view_total_time": 16657466
+   "ig_reels_avg_watch_time": 32228,
+   "ig_reels_video_view_total_time": 16661958
   },
   {
    "n": 15,
@@ -307,13 +307,13 @@
    "jaime": 69,
    "commentaires": 9,
    "dans_le_fil": true,
-   "views": 2430,
+   "views": 2432,
    "reach": 1550,
    "saved": 25,
    "shares": 31,
    "total_interactions": 137,
-   "ig_reels_avg_watch_time": 37603,
-   "ig_reels_video_view_total_time": 60955923
+   "ig_reels_avg_watch_time": 37566,
+   "ig_reels_video_view_total_time": 60971205
   },
   {
    "n": 16,
@@ -326,13 +326,13 @@
    "jaime": 136,
    "commentaires": 9,
    "dans_le_fil": true,
-   "views": 4594,
+   "views": 4607,
    "reach": 3036,
-   "saved": 117,
+   "saved": 118,
    "shares": 89,
-   "total_interactions": 360,
-   "ig_reels_avg_watch_time": 44114,
-   "ig_reels_video_view_total_time": 139137831
+   "total_interactions": 361,
+   "ig_reels_avg_watch_time": 44133,
+   "ig_reels_video_view_total_time": 139507413
   },
   {
    "n": 17,
@@ -361,16 +361,16 @@
    "fichier": "ssstik.io_@nicolas_nekmo_1791291684104.mp4",
    "accroche": "Pas besoin de faire des millions de streams pour toucher de l'argent quand on est artiste indépendant.",
    "lien": "https://www.instagram.com/reel/DhVwQZ8p8sM/",
-   "jaime": 170,
+   "jaime": 171,
    "commentaires": 5,
    "dans_le_fil": true,
-   "views": 7482,
-   "reach": 6024,
-   "saved": 282,
+   "views": 7503,
+   "reach": 6034,
+   "saved": 283,
    "shares": 174,
-   "total_interactions": 644,
-   "ig_reels_avg_watch_time": 18518,
-   "ig_reels_video_view_total_time": 113460845
+   "total_interactions": 646,
+   "ig_reels_avg_watch_time": 18530,
+   "ig_reels_video_view_total_time": 113814995
   },
   {
    "n": 19,
@@ -383,13 +383,13 @@
    "jaime": 29,
    "commentaires": 0,
    "dans_le_fil": true,
-   "views": 2826,
-   "reach": 2121,
+   "views": 2835,
+   "reach": 2130,
    "saved": 12,
    "shares": 14,
    "total_interactions": 59,
-   "ig_reels_avg_watch_time": 14630,
-   "ig_reels_video_view_total_time": 31308717
+   "ig_reels_avg_watch_time": 14608,
+   "ig_reels_video_view_total_time": 31378601
   },
   {
    "n": 20,
@@ -402,13 +402,13 @@
    "jaime": 130,
    "commentaires": 4,
    "dans_le_fil": true,
-   "views": 4074,
-   "reach": 2734,
+   "views": 4104,
+   "reach": 2745,
    "saved": 105,
    "shares": 62,
    "total_interactions": 308,
-   "ig_reels_avg_watch_time": 33495,
-   "ig_reels_video_view_total_time": 95428790
+   "ig_reels_avg_watch_time": 33566,
+   "ig_reels_video_view_total_time": 96235406
   },
   {
    "n": 21,
@@ -418,16 +418,16 @@
    "fichier": "tiktok_2026-10-14_7696471549708160288.mp4",
    "accroche": "DJ : comment faire sa place quand on débute ? Voilà ce que j'ai observé.",
    "lien": "https://www.instagram.com/reel/DhdfE0osZaN/",
-   "jaime": 41,
+   "jaime": 44,
    "commentaires": 1,
-   "dans_le_fil": false,
-   "views": 3192,
-   "reach": 2619,
-   "saved": 61,
-   "shares": 16,
-   "total_interactions": 119,
-   "ig_reels_avg_watch_time": 36003,
-   "ig_reels_video_view_total_time": 96417888
+   "dans_le_fil": true,
+   "views": 3393,
+   "reach": 2723,
+   "saved": 64,
+   "shares": 17,
+   "total_interactions": 126,
+   "ig_reels_avg_watch_time": 35441,
+   "ig_reels_video_view_total_time": 98987481
   },
   {
    "n": 22,
@@ -440,13 +440,13 @@
    "jaime": 102,
    "commentaires": 9,
    "dans_le_fil": true,
-   "views": 5048,
-   "reach": 3702,
+   "views": 5072,
+   "reach": 3732,
    "saved": 80,
    "shares": 38,
    "total_interactions": 232,
-   "ig_reels_avg_watch_time": 32754,
-   "ig_reels_video_view_total_time": 124041885
+   "ig_reels_avg_watch_time": 32752,
+   "ig_reels_video_view_total_time": 124689878
   },
   {
    "n": 23,
@@ -475,16 +475,16 @@
    "fichier": "ssstik.io_@nicolas_nekmo_1791289760306.mp4",
    "accroche": "Distribution, licence, contrat d'artiste : tu sais ce que tu touches vraiment ?",
    "lien": "https://www.instagram.com/reel/DhlNB2fhtM0/",
-   "jaime": 70,
+   "jaime": 73,
    "commentaires": 3,
    "dans_le_fil": true,
-   "views": 2839,
-   "reach": 1770,
+   "views": 2986,
+   "reach": 1895,
    "saved": 43,
-   "shares": 35,
-   "total_interactions": 154,
-   "ig_reels_avg_watch_time": 59127,
-   "ig_reels_video_view_total_time": 109858830
+   "shares": 38,
+   "total_interactions": 160,
+   "ig_reels_avg_watch_time": 57676,
+   "ig_reels_video_view_total_time": 114487381
   },
   {
    "n": 25,
@@ -494,16 +494,16 @@
    "fichier": "tiktok_2026-10-14_7696426435979808033.mp4",
    "accroche": "Avec 10 000 € de budget pour lancer un titre, voilà ce que je ferais.",
    "lien": "https://www.instagram.com/reel/DhnyhUnOC9z/",
-   "jaime": 0,
+   "jaime": 4,
    "commentaires": 0,
    "dans_le_fil": false,
-   "views": 0,
-   "reach": 0,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 0,
-   "ig_reels_video_view_total_time": 0
+   "views": 733,
+   "reach": 608,
+   "saved": 12,
+   "shares": 8,
+   "total_interactions": 24,
+   "ig_reels_avg_watch_time": 28579,
+   "ig_reels_video_view_total_time": 17519410
   }
  ],
  "erreurs": []
