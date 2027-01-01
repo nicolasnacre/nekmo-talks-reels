@@ -1,5 +1,5 @@
 """Publie le prochain Reel de queue.json sur Instagram (API Instagram Login)."""
-import json, os, sys, time, subprocess, zipfile, shutil, datetime, re
+import json, os, sys, time, subprocess, zipfile, shutil, datetime, re, zoneinfo
 import requests
 
 DRY = os.environ.get("DRY_RUN", "false").lower() == "true"
@@ -15,7 +15,12 @@ state = json.load(open("state.json"))
 if state["published"] and not DRY:
     last = datetime.datetime.fromisoformat(state["published"][-1]["at"].rstrip("Z"))
     hours = (datetime.datetime.utcnow() - last).total_seconds() / 3600
-    if hours < 12:
+    # même jour à Paris : évite un second Reel le soir après une publication du matin
+    paris = zoneinfo.ZoneInfo("Europe/Paris")
+    utc = datetime.timezone.utc
+    same_day = (last.replace(tzinfo=utc).astimezone(paris).date()
+                == datetime.datetime.now(utc).astimezone(paris).date())
+    if hours < 12 or same_day:
         print(f"Déjà un Reel publié il y a {hours:.1f} h, rien à faire.")
         sys.exit(0)
 
@@ -57,6 +62,8 @@ print("vidéo extraite :", os.path.getsize(out), "octets")
 #       et fin coupée de TRIM secondes
 TRIM = float(os.environ.get("TRIM_END", "3"))
 INTRO = float(os.environ.get("INTRO_FX_SECONDS", "5"))
+if "sans retouche" in item["note"]:  # vidéo publiée telle quelle
+    TRIM = INTRO = 0
 subprocess.run([sys.executable, "-m", "pip", "install", "-q", "imageio-ffmpeg"], check=True)
 ff = subprocess.check_output([sys.executable, "-c", "import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())"]).decode().strip()
 info = subprocess.run([ff, "-i", out], capture_output=True, text=True).stderr
